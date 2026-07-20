@@ -521,6 +521,7 @@
                 "badpixxel/php-sdk": "^3.0",
                 "symfony/flex": "^2.0"
             },
+            "default-branch": true,
             "type": "bundle",
             "autoload": {
                 "psr-4": {
@@ -546,12 +547,12 @@
             "source": {
                 "type": "git",
                 "url": "https://gitlab.com/paddock-project/paddock-core.git",
-                "reference": "dd594187a24d0f31466822e96dc6a3a419d9271b"
+                "reference": "ed0272e12c3f58fb3a15dddf90d0ab86689074d8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-core/repository/archive.zip?sha=dd594187a24d0f31466822e96dc6a3a419d9271b",
-                "reference": "dd594187a24d0f31466822e96dc6a3a419d9271b",
+                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-core/repository/archive.zip?sha=ed0272e12c3f58fb3a15dddf90d0ab86689074d8",
+                "reference": "ed0272e12c3f58fb3a15dddf90d0ab86689074d8",
                 "shasum": ""
             },
             "require": {
@@ -579,6 +580,7 @@
             "suggest": {
                 "league/flysystem-sftp-v3": "Required to load Paddock configurations over SFTP"
             },
+            "default-branch": true,
             "bin": [
                 "bin/paddock"
             ],
@@ -599,7 +601,7 @@
             "support": {
                 "source": "https://gitlab.com/paddock-project/paddock-core/-/tree/5.x"
             },
-            "time": "2026-07-18T11:31:55+00:00"
+            "time": "2026-07-20T13:28:28+00:00"
         },
         {
             "name": "badpixxel/paddock-mongodb",
@@ -625,6 +627,7 @@
                 "badpixxel/php-sdk": "^3.0",
                 "symfony/flex": "^2.0"
             },
+            "default-branch": true,
             "type": "bundle",
             "autoload": {
                 "psr-4": {
@@ -675,6 +678,7 @@
                 "symfony/flex": "^2.0",
                 "symfony/stimulus-bundle": "^2.0"
             },
+            "default-branch": true,
             "type": "bundle",
             "autoload": {
                 "psr-4": {
@@ -701,12 +705,12 @@
             "source": {
                 "type": "git",
                 "url": "https://gitlab.com/paddock-project/paddock-nrpe.git",
-                "reference": "7213d9f8fa005c111a3b263f448c4cf622ed0c35"
+                "reference": "d2ef00d010cf9c68fd186fe8428cf5978269f379"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-nrpe/repository/archive.zip?sha=7213d9f8fa005c111a3b263f448c4cf622ed0c35",
-                "reference": "7213d9f8fa005c111a3b263f448c4cf622ed0c35",
+                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-nrpe/repository/archive.zip?sha=d2ef00d010cf9c68fd186fe8428cf5978269f379",
+                "reference": "d2ef00d010cf9c68fd186fe8428cf5978269f379",
                 "shasum": ""
             },
             "require": {
@@ -717,6 +721,7 @@
                 "badpixxel/php-sdk": "^3.0",
                 "symfony/flex": "^2.0"
             },
+            "default-branch": true,
             "type": "bundle",
             "autoload": {
                 "psr-4": {
@@ -731,7 +736,7 @@
             "support": {
                 "source": "https://gitlab.com/paddock-project/paddock-nrpe/-/tree/5.x"
             },
-            "time": "2026-07-18T01:20:14+00:00"
+            "time": "2026-07-20T13:29:50+00:00"
         },
         {
             "name": "badpixxel/paddock-sentry",
@@ -757,6 +762,7 @@
                 "badpixxel/php-sdk": "^3.0",
                 "symfony/flex": "^2.0"
             },
+            "default-branch": true,
             "type": "bundle",
             "autoload": {
                 "psr-4": {
@@ -779,12 +785,12 @@
             "source": {
                 "type": "git",
                 "url": "https://gitlab.com/paddock-project/paddock-seo.git",
-                "reference": "3af075881eee8b6a7a3d856ae5f0e644be08d361"
+                "reference": "8bdb303ac1ce111d5095a95eb70a9fc42af74a97"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-seo/repository/archive.zip?sha=3af075881eee8b6a7a3d856ae5f0e644be08d361",
-                "reference": "3af075881eee8b6a7a3d856ae5f0e644be08d361",
+                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-seo/repository/archive.zip?sha=8bdb303ac1ce111d5095a95eb70a9fc42af74a97",
+                "reference": "8bdb303ac1ce111d5095a95eb70a9fc42af74a97",
                 "shasum": ""
             },
             "require": {
@@ -798,6 +804,7 @@
                 "badpixxel/php-sdk": "^3.0",
                 "symfony/flex": "^2.0"
             },
+            "default-branch": true,
             "type": "bundle",
             "autoload": {
                 "psr-4": {
@@ -816,7 +823,7 @@
                 "issues": "https://gitlab.com/paddock-project/paddock-seo/-/issues",
                 "source": "https://gitlab.com/paddock-project/paddock-seo/-/tree/5.x"
             },
-            "time": "2026-07-18T01:20:15+00:00"
+            "time": "2026-07-20T13:42:20+00:00"
         },
         {
             "name": "badpixxel/paddock-system",
@@ -840,6 +847,7 @@
                 "badpixxel/php-sdk": "^3.0",
                 "symfony/flex": "^2.0"
             },
+            "default-branch": true,
             "type": "bundle",
             "autoload": {
                 "psr-4": {

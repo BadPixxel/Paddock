@@ -26,7 +26,8 @@ set -e
 # Builder Php has no Database Extensions: Real Runtime is the Micro Sfx.
 # Plugins & Scripts are Disabled: Flex must never Touch the Project Files here.
 COMPOSER_FLAGS="--prefer-dist --no-interaction --no-progress --quiet --no-plugins --no-scripts --ignore-platform-req=ext-mongodb --ignore-platform-req=ext-pdo_mysql"
-git config --global --add safe.directory /paddock 2>/dev/null || true
+# Wildcard: mounted project AND vendor packages installed from source (dev versions)
+git config --global --add safe.directory '*' 2>/dev/null || true
 
 ################################################################################
 # Build Application Phar (No Dev Dependencies)
