@@ -15,23 +15,10 @@
 # Standalone Static Binary Build
 ################################################################
 
-# Build & Push the Builder Image (only when PHP/extensions change)
-builder:
-    stage:            Binary
-    tags:             [ Dedicated-Docker ]
-    image:            docker:stable
-    when:             manual
-    services:
-        - docker:dind
-    script:
-        - docker login -u gitlab-ci-token -p $CI_JOB_TOKEN $CI_REGISTRY
-        - docker build -t $CI_REGISTRY_IMAGE/builder:latest docker/builder
-        - docker push $CI_REGISTRY_IMAGE/builder:latest
-
 # Assemble the Standalone Binary from the Builder Image
 # Automatic on Tags | Manual on Branches
 binary:
-    stage:            Binary
+    stage:            Builds
     tags:             [ Dedicated ]
     image:            registry.gitlab.com/paddock-project/paddock/builder:latest
     rules:
@@ -57,7 +44,7 @@ binary:
 # Publish GitLab Release with Downloadable Binary Asset (Tags Only)
 # => https://gitlab.com/paddock-project/paddock/-/releases/permalink/latest/downloads/paddock
 release:
-    stage:            Binary
+    stage:            Builds
     tags:             [ Dedicated ]
     image:            registry.gitlab.com/gitlab-org/release-cli:latest
     needs:            [ binary ]

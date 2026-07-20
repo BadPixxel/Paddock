@@ -14,11 +14,12 @@
 ################################################################
 # Defined Pipeline Stages
 stages:
+  - Docker
   - Symfony-5
   - Symfony-6
   - Symfony-7
   - Symfony-8
-  - Binary
+  - Builds
 
 ################################################################
 # Global Variables: Databases Services Access
@@ -32,6 +33,7 @@ variables:
 # Pipeline Parts
 include:
     - local: gitlab/base.yml
+    - local: gitlab/docker.yml
     - local: gitlab/symfony-5.yml
     - local: gitlab/symfony-6.yml
     - local: gitlab/symfony-7.yml
