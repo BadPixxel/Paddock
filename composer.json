@@ -1,23 +1,23 @@
 {
-    "name": "badpixxel/paddock",
-    "description": "Just The Paddock Project",
-    "type": "project",
-    "license": "MIT",
-    "minimum-stability": "dev",
-    "prefer-stable": true,
+    "name":                         "badpixxel/paddock",
+    "description":                  "Just The Paddock Project",
+    "type":                         "project",
+    "license":                      "MIT",
+    "minimum-stability":            "dev",
+    "prefer-stable":                true,
     "require": {
         "php":                                      "^7.4|^8.0",
-        "badpixxel/paddock-core":                   "dev-main",
-        "badpixxel/paddock-system":                 "dev-main",
-        "badpixxel/paddock-backups":                "dev-main",
-        "badpixxel/paddock-mysql":                  "dev-main",
-        "badpixxel/paddock-mongodb":                "dev-main",
-        "badpixxel/paddock-nrpe":                   "dev-main",
-        "badpixxel/paddock-sentry":                 "dev-main",
-        "badpixxel/paddock-seo":                    "dev-main"
+        "badpixxel/paddock-core":                   "^4.0",
+        "badpixxel/paddock-system":                 "^4.0",
+        "badpixxel/paddock-backups":                "^4.0",
+        "badpixxel/paddock-mysql":                  "^4.0",
+        "badpixxel/paddock-mongodb":                "^4.0",
+        "badpixxel/paddock-nrpe":                   "^4.0",
+        "badpixxel/paddock-sentry":                 "^4.0",
+        "badpixxel/paddock-seo":                    "^4.0"
     },
     "require-dev": {
-        "badpixxel/php-sdk":                        "dev-main"
+        "badpixxel/php-sdk":                        "^2.0"
     },
     "config": {
         "bin-dir":                                  "bin",

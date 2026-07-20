@@ -16,7 +16,7 @@
 stages:
   - docker
   - tests
-  - deploy
+#  - deploy
 
 ################################################################
 # Functional Tests
@@ -95,22 +95,22 @@ docker:
 #################################################################
 ## Build Documentation
 #################################################################
-pages:
-    image:      registry.gitlab.com/badpixxel-projects/php-sdk:jekyll
-    stage:      deploy
-    retry:      2
-    tags:       [ Dedicated ]
-    ################################################################################
-    # Run Test Script
-    script:
-        - cp .env.test .env
-        - cp -Rf ./scripts ./src/Docs/
-      # Run Composer to Build Dependencies
-        - curl -s https://raw.githubusercontent.com/BadPixxel/Php-Sdk/main/ci/composer.sh  | bash
-        # Build Documentation
-        - php bin/grumphp run --tasks=build-docs
-        # Export Configurations
-        - php bin/paddock paddock:export public/paddock.yml
-    artifacts:
-        paths:
-            - public
+#pages:
+#    image:      registry.gitlab.com/badpixxel-projects/php-sdk:jekyll
+#    stage:      deploy
+#    retry:      2
+#    tags:       [ Dedicated ]
+#    ################################################################################
+#    # Run Test Script
+#    script:
+#        - cp .env.test .env
+#        - cp -Rf ./scripts ./src/Docs/
+#      # Run Composer to Build Dependencies
+#        - curl -s https://raw.githubusercontent.com/BadPixxel/Php-Sdk/main/ci/composer.sh  | bash
+#        # Build Documentation
+#        - php bin/grumphp run --tasks=build-docs
+#        # Export Configurations
+#        - php bin/paddock paddock:export public/paddock.yml
+#    artifacts:
+#        paths:
+#            - public
