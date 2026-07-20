@@ -1,0 +1,39 @@
+################################################################################
+#
+# Copyright (C) BadPixxel <www.badpixxel.com>
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+#
+# For the full copyright and license information, please view the LICENSE
+# file that was distributed with this source code.
+#
+################################################################################
+
+################################################################################
+# Paddock Project Harness Configuration
+# End-to-End Tracks exercising the Aggregated Components
+################################################################################
+
+tracks:
+
+    project-php:
+        collector:      "system-php-constant"
+        description:    "[PROJECT] Check PHP Runtime"
+        rules:
+            PHP_VERSION:                    { rule: version, gt: { error: "8.1.0" }, lt: { error: "9.0" } }
+            PHP_INT_SIZE:                   { eq: 8 }
+
+    project-mysql:
+        collector:      "mysql-variable"
+        description:    "[PROJECT] Check MySql Server"
+        rules:
+            "@@GLOBAL.performance_schema":  { eq: "1" }
+            "@@GLOBAL.max_allowed_packet":  { gte: "4M" }
+
+    project-mongodb:
+        collector:      "mongodb-version"
+        description:    "[PROJECT] Check MongoDb Server"
+        rules:
+            version:                        { rule: version, gte: { error: "6.0" }, lt: { error: "9.0" } }

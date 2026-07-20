@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 /*
  *  Copyright (C) BadPixxel <www.badpixxel.com>
  *
@@ -11,12 +13,13 @@
  *  file that was distributed with this source code.
  */
 
-use Symfony\Component\Dotenv\Dotenv;
-
 require dirname(__DIR__).'/vendor/autoload.php';
 
-if (file_exists(dirname(__DIR__).'/config/bootstrap.php')) {
-    require dirname(__DIR__).'/config/bootstrap.php';
-} elseif (method_exists(Dotenv::class, 'loadEnv')) {
-    (new Dotenv())->loadEnv(dirname(__DIR__).'/.env');
-}
+//==============================================================================
+// Register Symfony ErrorHandler before PHPUnit captures handler state
+// @see https://github.com/symfony/symfony/issues/53812
+//==============================================================================
+
+use Symfony\Component\ErrorHandler\ErrorHandler;
+
+ErrorHandler::register(null, false);

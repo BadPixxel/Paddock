@@ -1,0 +1,76 @@
+################################################################################
+#
+# Copyright (C) BadPixxel <www.badpixxel.com>
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+#
+# For the full copyright and license information, please view the LICENSE
+# file that was distributed with this source code.
+#
+################################################################################
+
+################################################################
+# Standalone Static Binary Build
+################################################################
+
+# Build & Push the Builder Image (only when PHP/extensions change)
+builder:
+    stage:            Binary
+    tags:             [ Dedicated-Docker ]
+    image:            docker:stable
+    when:             manual
+    services:
+        - docker:dind
+    script:
+        - docker login -u gitlab-ci-token -p $CI_JOB_TOKEN $CI_REGISTRY
+        - docker build -t $CI_REGISTRY_IMAGE/builder:latest docker/builder
+        - docker push $CI_REGISTRY_IMAGE/builder:latest
+
+# Assemble the Standalone Binary from the Builder Image
+# Automatic on Tags | Manual on Branches
+binary:
+    stage:            Binary
+    tags:             [ Dedicated ]
+    image:            registry.gitlab.com/paddock-project/paddock/builder:latest
+    rules:
+        - if:         $CI_COMMIT_TAG
+        - when:       manual
+          allow_failure: true
+    script:
+        - build-binary
+        # Smoke Test
+        - dist/paddock list
+        - dist/paddock paddock:collectors
+        # Upload to Generic Package Registry (Version = Tag | Branch Slug)
+        - VERSION=${CI_COMMIT_TAG:-$CI_COMMIT_REF_SLUG}
+        - 'curl --fail --header "JOB-TOKEN: $CI_JOB_TOKEN" --upload-file dist/paddock
+            "$CI_API_V4_URL/projects/$CI_PROJECT_ID/packages/generic/paddock/$VERSION/paddock"'
+    ################################################################################
+    # Publish Binary as Artifact
+    artifacts:
+        expire_in:  1 month
+        paths:
+            - dist/paddock
+
+# Publish GitLab Release with Downloadable Binary Asset (Tags Only)
+# => https://gitlab.com/paddock-project/paddock/-/releases/permalink/latest/downloads/paddock
+release:
+    stage:            Binary
+    tags:             [ Dedicated ]
+    image:            registry.gitlab.com/gitlab-org/release-cli:latest
+    needs:            [ binary ]
+    rules:
+        - if:         $CI_COMMIT_TAG
+    script:
+        - echo "Publishing Release $CI_COMMIT_TAG"
+    release:
+        tag_name:     $CI_COMMIT_TAG
+        description:  "Paddock Standalone Binary $CI_COMMIT_TAG (linux x86_64)"
+        assets:
+            links:
+                - name:       "paddock (linux x86_64)"
+                  url:        "$CI_API_V4_URL/projects/$CI_PROJECT_ID/packages/generic/paddock/$CI_COMMIT_TAG/paddock"
+                  filepath:   "/paddock"
+                  link_type:  package

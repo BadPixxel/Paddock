@@ -1,0 +1,36 @@
+################################################################################
+#
+# Copyright (C) BadPixxel <www.badpixxel.com>
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+#
+# For the full copyright and license information, please view the LICENSE
+# file that was distributed with this source code.
+#
+################################################################################
+
+################################################################################
+# Symfony 5 + PHP 8.1
+################################################################################
+
+services:
+
+    sf5:
+        image:              "registry.gitlab.com/badpixxel-projects/php-sdk:php-8.1"
+        container_name:     sf5.project.paddock.local
+        volumes:
+            - ${PWD}:/var/www/html
+            - sf5-var:/var/www/html/var
+            - sf5-vendor:/var/www/html/vendor
+            - ${HOME}/.cache/composer:/tmp/composer-cache
+        environment:
+            SYMFONY_REQUIRE:                5.4.*
+            COMPOSER_CACHE_DIR:             /tmp/composer-cache
+            DATABASE_URL:                   "mysql://root:admin@mysql:3306/paddock"
+            MONGODB_URL:                    "mongodb://mongo:27017/paddock"
+
+volumes:
+    sf5-var: ~
+    sf5-vendor: ~

@@ -1,0 +1,38 @@
+################################################################################
+#
+# Copyright (C) BadPixxel <www.badpixxel.com>
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+#
+# For the full copyright and license information, please view the LICENSE
+# file that was distributed with this source code.
+#
+################################################################################
+
+################################################################################
+# Symfony 8 + PHP 8.5
+################################################################################
+
+services:
+
+    sf8:
+        image:              "registry.gitlab.com/badpixxel-projects/php-sdk:php-8.5"
+        container_name:     sf8.project.paddock.local
+        volumes:
+            - ${PWD}:/var/www/html
+            - sf8-var:/var/www/html/var
+            - sf8-vendor:/var/www/html/vendor
+            - ${HOME}/.cache/composer:/tmp/composer-cache
+        environment:
+            # 7.4 fallback needed by QA tools (pdepend caps at symfony/config ^7
+            # until pdepend 3.0 stable) => runtime stack still resolves to 8.x
+            SYMFONY_REQUIRE:                "7.4.*|8.0.*"
+            COMPOSER_CACHE_DIR:             /tmp/composer-cache
+            DATABASE_URL:                   "mysql://root:admin@mysql:3306/paddock"
+            MONGODB_URL:                    "mongodb://mongo:27017/paddock"
+
+volumes:
+    sf8-var: ~
+    sf8-vendor: ~

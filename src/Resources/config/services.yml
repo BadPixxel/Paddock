@@ -10,7 +10,7 @@ services:
     ########################################################################
 
     BadPixxel\Paddock\Collector\:
-        resource: '../../Collector/'
+        resource: '../../Collector/**'
         tags:    [ 'paddock.collector' ]
 
     ########################################################################
@@ -18,5 +18,5 @@ services:
     ########################################################################
 
     BadPixxel\Paddock\EventSubscriber\:
-        resource: '../../EventSubscriber/'
+        resource: '../../EventSubscriber/**'
         tags:    [ kernel.event_subscriber ]

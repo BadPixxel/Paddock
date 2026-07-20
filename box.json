@@ -1,0 +1,20 @@
+{
+    "main": "vendor/badpixxel/paddock-core/bin/paddock",
+    "output": "dist/paddock.phar",
+    "directories": [
+        "src",
+        "config",
+        "vendor"
+    ],
+    "files": [
+        "composer.json",
+        "src/Collector/.gitkeep",
+        "src/EventSubscriber/.gitkeep",
+        "src/Tracks/.gitkeep",
+        "src/Entity/.gitkeep",
+        "src/Document/.gitkeep"
+    ],
+    "dump-autoload": false,
+    "check-requirements": false,
+    "stub": true
+}

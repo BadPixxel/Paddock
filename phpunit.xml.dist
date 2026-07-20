@@ -7,21 +7,26 @@
          colors="true"
          bootstrap="tests/bootstrap.php"
 >
-    <php>
-        <ini name="error_reporting" value="-1" />
-        <server name="APP_ENV" value="test" force="true" />
-        <server name="SHELL_VERBOSITY" value="-1" />
-    </php>
-
     <testsuites>
-        <testsuite name="Project Test Suite">
-            <directory>tests</directory>
+        <testsuite name="core">
+            <directory>tests/Core/</directory>
+        </testsuite>
+        <testsuite name="integration">
+            <directory>tests/Integration/</directory>
+        </testsuite>
+        <testsuite name="operational">
+            <directory>tests/Operational/</directory>
         </testsuite>
     </testsuites>
 
-    <filter>
-        <whitelist processUncoveredFilesFromWhitelist="true">
-            <directory suffix=".php">src</directory>
-        </whitelist>
-    </filter>
+    <php>
+        <ini name="error_reporting" value="-1" />
+        <server name="KERNEL_CLASS" value="BadPixxel\Paddock\Core\Symfony\Kernel" />
+        <server name="APP_ENV" value="test" force="true" />
+        <env name="APP_ENV" value="test" force="true" />
+        <env name="APP_SECRET" value="ThisIsNotASecretChangeMe" />
+        <env name="DATABASE_URL" value="mysql://root:admin@mysql:3306/paddock" />
+        <env name="MONGODB_URL" value="mongodb://mongo:27017/paddock" />
+        <server name="SHELL_VERBOSITY" value="-1" />
+    </php>
 </phpunit>

@@ -1,0 +1,63 @@
+################################################################################
+#
+# Copyright (C) BadPixxel <www.badpixxel.com>
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+#
+# For the full copyright and license information, please view the LICENSE
+# file that was distributed with this source code.
+#
+################################################################################
+
+################################################################
+# Base Template for Functional Tests
+# Same commands as `make verify` (docker) => CI & Local are identical
+################################################################
+
+.project_tests:
+    tags:       [ Dedicated ]
+    services:
+        - mysql:8.0
+        - mongo:7.0
+    ################################################################################
+    # Install & Configure Environment
+    before_script:
+        # Run Composer to Build Dependencies
+        - composer update --prefer-dist --no-interaction --no-progress
+
+    ################################################################################
+    # Run Test Script
+    script:
+        # Execute Grumphp Testsuites
+        - php bin/grumphp run -n --testsuite=travis
+        - php bin/grumphp run -n --testsuite=csfixer
+        - php bin/grumphp run -n --testsuite=phpstan
+        # Execute Paddock Commands: Harness Tracks Only
+        # (components default tracks target live servers => bare CI box fails)
+        - bin/paddock paddock:collectors
+        - bin/paddock paddock:config --env=test
+        - bin/paddock paddock:tracks --env=test
+        - bin/paddock paddock:run project-php --env=test -p 0 -f junit -o var/paddock-php-junit.xml -vv
+        - bin/paddock paddock:run project-mysql --env=test -p 0 -f junit -o var/paddock-mysql-junit.xml -vv
+        - bin/paddock paddock:run project-mongodb --env=test -p 0 -f junit -o var/paddock-mongodb-junit.xml -vv
+        # Execute PhpUnit Tests (JUnit Report for GitLab)
+        - bin/phpunit --log-junit var/phpunit-junit.xml
+
+    ################################################################################
+    # Publish JUnit Report to GitLab
+    artifacts:
+        when:       always
+        expire_in:  1 week
+        reports:
+            junit:
+                - var/phpunit-junit.xml
+                - var/paddock-php-junit.xml
+                - var/paddock-mysql-junit.xml
+                - var/paddock-mongodb-junit.xml
+
+    ################################################################################
+    # Run After Script
+    after_script:
+        - composer outdated -D

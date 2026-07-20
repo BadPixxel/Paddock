@@ -1,21 +1,14 @@
 
 ################################################################################
 #
-# * This file is part of BadPixxel Paddock.
-# *
-# * Copyright (C) 2015-2021 BadPixxel  <www.badpixxel.com>
-# *
-# * This program is free software: you can redistribute it
-# * and/or modify it under the terms of the GNU General Public License
-# * as published by the Free Software Foundation, version 3.
-# *
-# * This program is distributed in the hope that it will be useful,
-# * but WITHOUT ANY WARRANTY; without even the implied warranty of
-# * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
-# * See the GNU General Public License for more details.
-# *
-# * You should have received a copy of the GNU General Public License
-# * long with this program. If not, see <https://www.gnu.org/licenses/>.
+# Copyright (C) BadPixxel <www.badpixxel.com>
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+#
+# For the full copyright and license information, please view the LICENSE
+# file that was distributed with this source code.
 #
 ################################################################################
 
@@ -23,7 +16,7 @@
 # Override Config. for Php Core Module
 parameters:
     mode:               "badpixxel"
-    exclude:            ['vendor', 'var', 'doc', "tests/Fixtures"]
+    exclude:            [ 'vendor', 'var', 'doc', 'docs', 'dist', 'public', 'scripts', 'tests/Fixtures', 'tests/public', 'tests/source', 'tests/backup-2' ]
 
     # For Building Splash Documentation
     doc-src:            '/src/Resources/docs'

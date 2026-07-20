@@ -11,11 +11,13 @@
  *  file that was distributed with this source code.
  */
 
+//====================================================================//
 // CORE BUNDLES
 //====================================================================//
+
 $bundles = array(
     Symfony\Bundle\FrameworkBundle\FrameworkBundle::class => array('all' => true),
-    Knp\Bundle\GaufretteBundle\KnpGaufretteBundle::class => array('all' => true),
+    Symfony\Bundle\TwigBundle\TwigBundle::class => array('all' => true),
     BadPixxel\Paddock\Core\PaddockCoreBundle::class => array('all' => true),
     BadPixxel\Paddock\PaddockProjectBundle::class => array('all' => true),
     BadPixxel\Paddock\Backup\PaddockBackupBundle::class => array('all' => true),
@@ -48,8 +50,8 @@ if (extension_loaded("mongodb")) {
 //====================================================================//
 
 $bundles = array_merge($bundles, array(
-    BadPixxel\Paddock\Apps\Nrpe\PaddockNrpeBundle::class => array('all' => true),
-    BadPixxel\Paddock\Apps\Sentry\PaddockSentryBundle::class => array('all' => true),
+    BadPixxel\Paddock\System\Php\PaddockPhpBundle::class => array('all' => true),
+    BadPixxel\Paddock\System\Shell\PaddockShellBundle::class => array('all' => true),
 ));
 
 //====================================================================//
@@ -57,8 +59,9 @@ $bundles = array_merge($bundles, array(
 //====================================================================//
 
 $bundles = array_merge($bundles, array(
-    BadPixxel\Paddock\System\Php\PaddockPhpBundle::class => array('all' => true),
-    BadPixxel\Paddock\System\Shell\PaddockShellBundle::class => array('all' => true),
+    BadPixxel\Paddock\Apps\Nrpe\PaddockNrpeBundle::class => array('all' => true),
+    BadPixxel\Paddock\Apps\Sentry\PaddockSentryBundle::class => array('all' => true),
+    BadPixxel\Paddock\Seo\PaddockSeoBundle::class => array('all' => true),
 ));
 
 return $bundles;

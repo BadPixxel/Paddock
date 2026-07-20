@@ -1,0 +1,34 @@
+################################################################################
+#
+# Copyright (C) BadPixxel <www.badpixxel.com>
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+#
+# For the full copyright and license information, please view the LICENSE
+# file that was distributed with this source code.
+#
+################################################################################
+
+################################################################################
+# Paddock Binary Builder (php + composer + box + micro.sfx)
+#
+# Not started with `docker compose up` (dedicated profile):
+#   $ make binary       => docker compose run --rm builder
+#   $ make builder      => docker compose build builder
+################################################################################
+
+services:
+
+    builder:
+        image:              registry.gitlab.com/paddock-project/paddock/builder:latest
+        build:              ./builder
+        profiles:           [ "build" ]
+        working_dir:        /paddock
+        environment:
+            HOME:                   /tmp
+            COMPOSER_CACHE_DIR:     /tmp/composer-cache
+        volumes:
+            - ${PWD}:/paddock
+            - ${HOME}/.cache/composer:/tmp/composer-cache

@@ -1,0 +1,23 @@
+################################################################################
+#
+# Copyright (C) BadPixxel <www.badpixxel.com>
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+#
+# For the full copyright and license information, please view the LICENSE
+# file that was distributed with this source code.
+#
+################################################################################
+
+################################################################
+# Symfony 5
+################################################################
+
+sf5:php-8.1:
+    extends:          .project_tests
+    stage:            Symfony-5
+    image:            registry.gitlab.com/badpixxel-projects/php-sdk:php-8.1
+    variables:
+        SYMFONY_REQUIRE: 5.4.*
