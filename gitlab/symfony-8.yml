@@ -20,15 +20,11 @@ sf8:php-8.5:
     stage:            Symfony-8
     image:            registry.gitlab.com/badpixxel-projects/php-sdk:php-8.5
     variables:
-        # 7.4 fallback needed by QA tools (pdepend caps at symfony/config ^7
-        # until pdepend 3.0 stable) => runtime stack still resolves to 8.x
-        SYMFONY_REQUIRE: "7.4.*|8.0.*"
+        SYMFONY_REQUIRE: "8.0.*"
 
 sf8:php-8.4:
     extends:          .project_tests
     stage:            Symfony-8
     image:            registry.gitlab.com/badpixxel-projects/php-sdk:php-8.4
     variables:
-        # 7.4 fallback needed by QA tools (pdepend caps at symfony/config ^7
-        # until pdepend 3.0 stable) => runtime stack still resolves to 8.x
-        SYMFONY_REQUIRE: "7.4.*|8.0.*"
+        SYMFONY_REQUIRE: "8.0.*"

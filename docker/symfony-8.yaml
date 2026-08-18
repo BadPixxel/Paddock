@@ -26,9 +26,7 @@ services:
             - sf8-vendor:/var/www/html/vendor
             - ${HOME}/.cache/composer:/tmp/composer-cache
         environment:
-            # 7.4 fallback needed by QA tools (pdepend caps at symfony/config ^7
-            # until pdepend 3.0 stable) => runtime stack still resolves to 8.x
-            SYMFONY_REQUIRE:                "7.4.*|8.0.*"
+            SYMFONY_REQUIRE:                "8.0.*"
             COMPOSER_CACHE_DIR:             /tmp/composer-cache
             DATABASE_URL:                   "mysql://root:admin@mysql:3306/paddock"
             MONGODB_URL:                    "mongodb://mongo:27017/paddock"
