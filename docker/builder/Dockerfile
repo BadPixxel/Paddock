@@ -29,7 +29,7 @@
 FROM debian:bookworm AS spc
 
 ARG PHP_VERSION=8.5
-ARG EXTENSIONS="ctype,curl,dom,fileinfo,filter,iconv,mbstring,mongodb,mysqlnd,openssl,pcntl,pdo,pdo_mysql,phar,posix,session,simplexml,sockets,tokenizer,xml,xmlreader,xmlwriter,zip,zlib"
+ARG EXTENSIONS="ctype,curl,dom,fileinfo,filter,iconv,mbstring,mongodb,mysqlnd,openssl,pcntl,pdo,pdo_mysql,phar,posix,redis,session,simplexml,sockets,tokenizer,xml,xmlreader,xmlwriter,zip,zlib"
 
 RUN apt-get update -qq \
     && apt-get install -y -qq sudo curl xz-utils autoconf automake autopoint \

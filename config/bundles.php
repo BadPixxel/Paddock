@@ -46,6 +46,16 @@ if (extension_loaded("mongodb")) {
 }
 
 //====================================================================//
+// REDIS BUNDLES
+//====================================================================//
+
+if (extension_loaded("redis")) {
+    $bundles = array_merge($bundles, array(
+        BadPixxel\Paddock\System\Redis\PaddockRedisBundle::class => array('all' => true),
+    ));
+}
+
+//====================================================================//
 // SYSTEM BUNDLES
 //====================================================================//
 
