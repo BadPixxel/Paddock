@@ -18,6 +18,12 @@
 
 .project_tests:
     tags:       [ Dedicated ]
+    ################################################################################
+    # Composer Cache: Shared between Jobs (GitHub Rate Limits)
+    cache:
+        key:        "composer"
+        paths:
+            - .composer-cache/
     services:
         - mysql:8.0
         - mongo:7.0

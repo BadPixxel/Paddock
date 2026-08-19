@@ -39,3 +39,4 @@
 /bin/
 /dist/
 /config/reference.php
+/.composer-cache/

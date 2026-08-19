@@ -24,6 +24,7 @@ stages:
 ################################################################
 # Global Variables: Databases Services Access
 variables:
+    COMPOSER_CACHE_DIR:     "$CI_PROJECT_DIR/.composer-cache"
     MYSQL_ROOT_PASSWORD:    "admin"
     MYSQL_DATABASE:         "paddock"
     DATABASE_URL:           "mysql://root:admin@mysql:3306/paddock"
