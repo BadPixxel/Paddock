@@ -25,7 +25,7 @@ set -e
 ################################################################################
 # Builder Php has no Database Extensions: Real Runtime is the Micro Sfx.
 # Plugins & Scripts are Disabled: Flex must never Touch the Project Files here.
-COMPOSER_FLAGS="--prefer-dist --no-interaction --no-progress --quiet --no-plugins --no-scripts --ignore-platform-req=ext-mongodb --ignore-platform-req=ext-pdo_mysql"
+COMPOSER_FLAGS="--prefer-dist --no-interaction --no-progress --quiet --no-plugins --no-scripts --ignore-platform-req=ext-mongodb --ignore-platform-req=ext-pdo_mysql --ignore-platform-req=ext-redis"
 # Wildcard: mounted project AND vendor packages installed from source (dev versions)
 git config --global --add safe.directory '*' 2>/dev/null || true
 

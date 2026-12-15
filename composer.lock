@@ -499,16 +499,16 @@
         },
         {
             "name": "badpixxel/paddock-backups",
-            "version": "5.x-dev",
+            "version": "5.0.0",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.com/paddock-project/paddock-backups.git",
-                "reference": "413203fc69041b043099d7d448fde9c9445bd0b2"
+                "reference": "f536bf41ae6a301fade851c4dec8fe3bb5558a56"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-backups/repository/archive.zip?sha=413203fc69041b043099d7d448fde9c9445bd0b2",
-                "reference": "413203fc69041b043099d7d448fde9c9445bd0b2",
+                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-backups/repository/archive.zip?sha=f536bf41ae6a301fade851c4dec8fe3bb5558a56",
+                "reference": "f536bf41ae6a301fade851c4dec8fe3bb5558a56",
                 "shasum": ""
             },
             "require": {
@@ -521,7 +521,6 @@
                 "badpixxel/php-sdk": "^3.0",
                 "symfony/flex": "^2.0"
             },
-            "default-branch": true,
             "type": "bundle",
             "autoload": {
                 "psr-4": {
@@ -537,22 +536,22 @@
             ],
             "description": "Paddock - Backups Extension",
             "support": {
-                "source": "https://gitlab.com/paddock-project/paddock-backups/-/tree/5.x"
+                "source": "https://gitlab.com/paddock-project/paddock-backups/-/tree/5.0.0"
             },
-            "time": "2026-08-18T12:34:59+00:00"
+            "time": "2026-08-19T11:01:06+00:00"
         },
         {
             "name": "badpixxel/paddock-core",
-            "version": "5.x-dev",
+            "version": "5.0.0",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.com/paddock-project/paddock-core.git",
-                "reference": "f92057d4f175a1ba43546a9830f91fc8e95086ed"
+                "reference": "58da08edb6428a83b7b2c764b46327dee2aa98ff"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-core/repository/archive.zip?sha=f92057d4f175a1ba43546a9830f91fc8e95086ed",
-                "reference": "f92057d4f175a1ba43546a9830f91fc8e95086ed",
+                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-core/repository/archive.zip?sha=58da08edb6428a83b7b2c764b46327dee2aa98ff",
+                "reference": "58da08edb6428a83b7b2c764b46327dee2aa98ff",
                 "shasum": ""
             },
             "require": {
@@ -580,7 +579,6 @@
             "suggest": {
                 "league/flysystem-sftp-v3": "Required to load Paddock configurations over SFTP"
             },
-            "default-branch": true,
             "bin": [
                 "bin/paddock"
             ],
@@ -599,22 +597,22 @@
             ],
             "description": "Paddock - Core Bundle",
             "support": {
-                "source": "https://gitlab.com/paddock-project/paddock-core/-/tree/5.x"
+                "source": "https://gitlab.com/paddock-project/paddock-core/-/tree/5.0.0"
             },
-            "time": "2026-08-18T12:22:39+00:00"
+            "time": "2026-08-19T11:01:08+00:00"
         },
         {
             "name": "badpixxel/paddock-mongodb",
-            "version": "5.x-dev",
+            "version": "5.0.0",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.com/paddock-project/paddock-mongodb.git",
-                "reference": "00cabfd6aa63755036087956df15332f922036ab"
+                "reference": "6eb3f06b9f3c7b158ebc6df13e7993860b1b4502"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-mongodb/repository/archive.zip?sha=00cabfd6aa63755036087956df15332f922036ab",
-                "reference": "00cabfd6aa63755036087956df15332f922036ab",
+                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-mongodb/repository/archive.zip?sha=6eb3f06b9f3c7b158ebc6df13e7993860b1b4502",
+                "reference": "6eb3f06b9f3c7b158ebc6df13e7993860b1b4502",
                 "shasum": ""
             },
             "require": {
@@ -627,7 +625,6 @@
                 "badpixxel/php-sdk": "^3.0",
                 "symfony/flex": "^2.0"
             },
-            "default-branch": true,
             "type": "bundle",
             "autoload": {
                 "psr-4": {
@@ -643,29 +640,29 @@
             ],
             "description": "Paddock - Mongodb Extension",
             "support": {
-                "source": "https://gitlab.com/paddock-project/paddock-mongodb/-/tree/5.x"
+                "source": "https://gitlab.com/paddock-project/paddock-mongodb/-/tree/5.0.0"
             },
-            "time": "2026-08-18T12:26:05+00:00"
+            "time": "2026-08-19T11:01:06+00:00"
         },
         {
             "name": "badpixxel/paddock-mysql",
-            "version": "5.x-dev",
+            "version": "5.0.0",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.com/paddock-project/paddock-sql.git",
-                "reference": "63516e1a3b8442075256f2b5d1f7f12645a4baad"
+                "reference": "1162fca129da60a2b93763f4721bdde9f3dd7328"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-sql/repository/archive.zip?sha=63516e1a3b8442075256f2b5d1f7f12645a4baad",
-                "reference": "63516e1a3b8442075256f2b5d1f7f12645a4baad",
+                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-sql/repository/archive.zip?sha=1162fca129da60a2b93763f4721bdde9f3dd7328",
+                "reference": "1162fca129da60a2b93763f4721bdde9f3dd7328",
                 "shasum": ""
             },
             "require": {
                 "badpixxel/paddock-core": "^5.0",
                 "doctrine/dbal": "^3.6|^4.0",
                 "doctrine/doctrine-bundle": "^2.13|^3.0",
-                "doctrine/orm": "^2.20|^3.0",
+                "doctrine/orm": "^2.20|>=3.0 <3.6.8",
                 "php": "^8.1"
             },
             "require-dev": {
@@ -678,7 +675,6 @@
                 "symfony/flex": "^2.0",
                 "symfony/stimulus-bundle": "^2.0"
             },
-            "default-branch": true,
             "type": "bundle",
             "autoload": {
                 "psr-4": {
@@ -695,22 +691,22 @@
             "description": "Paddock - Sql Extension",
             "support": {
                 "issues": "https://gitlab.com/paddock-project/paddock-sql/-/issues",
-                "source": "https://gitlab.com/paddock-project/paddock-sql/-/tree/5.x"
+                "source": "https://gitlab.com/paddock-project/paddock-sql/-/tree/5.0.0"
             },
-            "time": "2026-08-18T12:26:31+00:00"
+            "time": "2026-09-15T17:55:27+00:00"
         },
         {
             "name": "badpixxel/paddock-nrpe",
-            "version": "5.x-dev",
+            "version": "5.0.0",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.com/paddock-project/paddock-nrpe.git",
-                "reference": "3afd9cd0bf7bec8a932399c0ef764d99b73115e7"
+                "reference": "a7f91a91a729f304f424abdda06de72240602ee5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-nrpe/repository/archive.zip?sha=3afd9cd0bf7bec8a932399c0ef764d99b73115e7",
-                "reference": "3afd9cd0bf7bec8a932399c0ef764d99b73115e7",
+                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-nrpe/repository/archive.zip?sha=a7f91a91a729f304f424abdda06de72240602ee5",
+                "reference": "a7f91a91a729f304f424abdda06de72240602ee5",
                 "shasum": ""
             },
             "require": {
@@ -721,7 +717,6 @@
                 "badpixxel/php-sdk": "^3.0",
                 "symfony/flex": "^2.0"
             },
-            "default-branch": true,
             "type": "bundle",
             "autoload": {
                 "psr-4": {
@@ -734,22 +729,22 @@
             ],
             "description": "Paddock - NRPE Extension",
             "support": {
-                "source": "https://gitlab.com/paddock-project/paddock-nrpe/-/tree/5.x"
+                "source": "https://gitlab.com/paddock-project/paddock-nrpe/-/tree/5.0.0"
             },
-            "time": "2026-08-18T12:26:06+00:00"
+            "time": "2026-08-19T11:01:08+00:00"
         },
         {
             "name": "badpixxel/paddock-redis",
-            "version": "5.x-dev",
+            "version": "5.0.0",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.com/paddock-project/paddock-redis.git",
-                "reference": "3a23e100e8defbe205b6a4482f8167f7b8384fc1"
+                "reference": "a6a609d0159176e6fd85346435e3300940d2c0b8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-redis/repository/archive.zip?sha=3a23e100e8defbe205b6a4482f8167f7b8384fc1",
-                "reference": "3a23e100e8defbe205b6a4482f8167f7b8384fc1",
+                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-redis/repository/archive.zip?sha=a6a609d0159176e6fd85346435e3300940d2c0b8",
+                "reference": "a6a609d0159176e6fd85346435e3300940d2c0b8",
                 "shasum": ""
             },
             "require": {
@@ -761,7 +756,6 @@
                 "badpixxel/php-sdk": "^3.0",
                 "symfony/flex": "^2.0"
             },
-            "default-branch": true,
             "type": "bundle",
             "autoload": {
                 "psr-4": {
@@ -778,22 +772,22 @@
             "description": "Paddock - Redis Extension",
             "support": {
                 "issues": "https://gitlab.com/paddock-project/paddock-redis/-/issues",
-                "source": "https://gitlab.com/paddock-project/paddock-redis/-/tree/5.x"
+                "source": "https://gitlab.com/paddock-project/paddock-redis/-/tree/5.0.0"
             },
-            "time": "2026-08-18T12:18:34+00:00"
+            "time": "2026-08-19T11:01:07+00:00"
         },
         {
             "name": "badpixxel/paddock-sentry",
-            "version": "5.x-dev",
+            "version": "5.0.0",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.com/paddock-project/paddock-sentry.git",
-                "reference": "07b7434f2ed5e713f00751bd5825971c7c2b9a45"
+                "reference": "4160f1e41953434e3762fa36571386b1cab783d9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-sentry/repository/archive.zip?sha=07b7434f2ed5e713f00751bd5825971c7c2b9a45",
-                "reference": "07b7434f2ed5e713f00751bd5825971c7c2b9a45",
+                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-sentry/repository/archive.zip?sha=4160f1e41953434e3762fa36571386b1cab783d9",
+                "reference": "4160f1e41953434e3762fa36571386b1cab783d9",
                 "shasum": ""
             },
             "require": {
@@ -806,7 +800,6 @@
                 "badpixxel/php-sdk": "^3.0",
                 "symfony/flex": "^2.0"
             },
-            "default-branch": true,
             "type": "bundle",
             "autoload": {
                 "psr-4": {
@@ -819,22 +812,22 @@
             ],
             "description": "Paddock - Sentry Extension",
             "support": {
-                "source": "https://gitlab.com/paddock-project/paddock-sentry/-/tree/5.x"
+                "source": "https://gitlab.com/paddock-project/paddock-sentry/-/tree/5.0.0"
             },
-            "time": "2026-08-18T12:41:48+00:00"
+            "time": "2026-08-19T11:01:48+00:00"
         },
         {
             "name": "badpixxel/paddock-seo",
-            "version": "5.x-dev",
+            "version": "5.0.0",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.com/paddock-project/paddock-seo.git",
-                "reference": "7a62e595f894e760a91b8642dfbc5eade661e0cc"
+                "reference": "842067d349eafab07d9301ba1a7b0164f4ddb522"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-seo/repository/archive.zip?sha=7a62e595f894e760a91b8642dfbc5eade661e0cc",
-                "reference": "7a62e595f894e760a91b8642dfbc5eade661e0cc",
+                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-seo/repository/archive.zip?sha=842067d349eafab07d9301ba1a7b0164f4ddb522",
+                "reference": "842067d349eafab07d9301ba1a7b0164f4ddb522",
                 "shasum": ""
             },
             "require": {
@@ -848,7 +841,6 @@
                 "badpixxel/php-sdk": "^3.0",
                 "symfony/flex": "^2.0"
             },
-            "default-branch": true,
             "type": "bundle",
             "autoload": {
                 "psr-4": {
@@ -865,22 +857,22 @@
             "description": "Paddock - Seo Extension",
             "support": {
                 "issues": "https://gitlab.com/paddock-project/paddock-seo/-/issues",
-                "source": "https://gitlab.com/paddock-project/paddock-seo/-/tree/5.x"
+                "source": "https://gitlab.com/paddock-project/paddock-seo/-/tree/5.0.0"
             },
-            "time": "2026-08-18T12:26:31+00:00"
+            "time": "2026-08-19T11:01:48+00:00"
         },
         {
             "name": "badpixxel/paddock-system",
-            "version": "5.x-dev",
+            "version": "5.0.0",
             "source": {
                 "type": "git",
                 "url": "https://gitlab.com/paddock-project/paddock-system.git",
-                "reference": "05aa21ae7302c44b3422d66e40d2c373fa544419"
+                "reference": "11a2a6142e44628988c1b0d7a3ed259671ba081b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-system/repository/archive.zip?sha=05aa21ae7302c44b3422d66e40d2c373fa544419",
-                "reference": "05aa21ae7302c44b3422d66e40d2c373fa544419",
+                "url": "https://gitlab.com/api/v4/projects/paddock-project%2Fpaddock-system/repository/archive.zip?sha=11a2a6142e44628988c1b0d7a3ed259671ba081b",
+                "reference": "11a2a6142e44628988c1b0d7a3ed259671ba081b",
                 "shasum": ""
             },
             "require": {
@@ -891,7 +883,6 @@
                 "badpixxel/php-sdk": "^3.0",
                 "symfony/flex": "^2.0"
             },
-            "default-branch": true,
             "type": "bundle",
             "autoload": {
                 "psr-4": {
@@ -907,9 +898,9 @@
             ],
             "description": "Paddock - System Extension (Services, PHP, Apt-Get)",
             "support": {
-                "source": "https://gitlab.com/paddock-project/paddock-system/-/tree/5.x"
+                "source": "https://gitlab.com/paddock-project/paddock-system/-/tree/5.0.0"
             },
-            "time": "2026-08-18T12:26:30+00:00"
+            "time": "2026-08-19T11:01:48+00:00"
         },
         {
             "name": "doctrine/collections",
@@ -1153,16 +1144,16 @@
         },
         {
             "name": "doctrine/doctrine-bundle",
-            "version": "3.3.1",
+            "version": "3.3.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/doctrine/DoctrineBundle.git",
-                "reference": "9b231f957020de52d6ac94fd72f0cbe8cf1eaad5"
+                "reference": "e6cd6aca912a5701fdc9bf4f0ad8f18f3f1448ed"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/doctrine/DoctrineBundle/zipball/9b231f957020de52d6ac94fd72f0cbe8cf1eaad5",
-                "reference": "9b231f957020de52d6ac94fd72f0cbe8cf1eaad5",
+                "url": "https://api.github.com/repos/doctrine/DoctrineBundle/zipball/e6cd6aca912a5701fdc9bf4f0ad8f18f3f1448ed",
+                "reference": "e6cd6aca912a5701fdc9bf4f0ad8f18f3f1448ed",
                 "shasum": ""
             },
             "require": {
@@ -1182,7 +1173,7 @@
             },
             "conflict": {
                 "doctrine/orm": "<3.0 || >=4.0",
-                "twig/twig": "<3.0.4"
+                "twig/twig": "<3.0.4 || >=5"
             },
             "require-dev": {
                 "doctrine/coding-standard": "^14",
@@ -1206,7 +1197,7 @@
                 "symfony/validator": "^6.4 || ^7.0 || ^8.0",
                 "symfony/web-profiler-bundle": "^6.4 || ^7.0 || ^8.0",
                 "symfony/yaml": "^6.4 || ^7.0 || ^8.0",
-                "twig/twig": "^3.21.1"
+                "twig/twig": "^3.21.1 || ^4"
             },
             "suggest": {
                 "doctrine/orm": "The Doctrine ORM integration is optional in the bundle.",
@@ -1251,7 +1242,7 @@
             ],
             "support": {
                 "issues": "https://github.com/doctrine/DoctrineBundle/issues",
-                "source": "https://github.com/doctrine/DoctrineBundle/tree/3.3.1"
+                "source": "https://github.com/doctrine/DoctrineBundle/tree/3.3.2"
             },
             "funding": [
                 {
@@ -1267,7 +1258,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-07-23T10:37:01+00:00"
+            "time": "2026-09-09T11:58:04+00:00"
         },
         {
             "name": "doctrine/event-manager",
@@ -1598,20 +1589,20 @@
         },
         {
             "name": "doctrine/mongodb-odm",
-            "version": "2.16.3",
+            "version": "2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/doctrine/mongodb-odm.git",
-                "reference": "a2e037f4d216156b7d508e62401fcc8f5057d287"
+                "reference": "c2bb52d4498901d91b4014d86b193f5eca7885d5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/doctrine/mongodb-odm/zipball/a2e037f4d216156b7d508e62401fcc8f5057d287",
-                "reference": "a2e037f4d216156b7d508e62401fcc8f5057d287",
+                "url": "https://api.github.com/repos/doctrine/mongodb-odm/zipball/c2bb52d4498901d91b4014d86b193f5eca7885d5",
+                "reference": "c2bb52d4498901d91b4014d86b193f5eca7885d5",
                 "shasum": ""
             },
             "require": {
-                "doctrine/collections": "^2.1",
+                "doctrine/collections": "^2.1 || ^3.1",
                 "doctrine/event-manager": "^1.0 || ^2.0",
                 "doctrine/instantiator": "^1.1 || ^2",
                 "doctrine/persistence": "^3.2 || ^4",
@@ -1624,6 +1615,7 @@
                 "symfony/console": "^5.4 || ^6.4 || ^7.0 || ^8.0",
                 "symfony/deprecation-contracts": "^2.2 || ^3.0",
                 "symfony/polyfill-php84": "^1.33",
+                "symfony/polyfill-php86": "^1.37",
                 "symfony/var-dumper": "^5.4 || ^6.4 || ^7.0 || ^8.0",
                 "symfony/var-exporter": "^6.4.1 || ^7.0 || ^8.0"
             },
@@ -1697,7 +1689,7 @@
             ],
             "support": {
                 "issues": "https://github.com/doctrine/mongodb-odm/issues",
-                "source": "https://github.com/doctrine/mongodb-odm/tree/2.16.3"
+                "source": "https://github.com/doctrine/mongodb-odm/tree/2.17.1"
             },
             "funding": [
                 {
@@ -1713,7 +1705,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-07-08T15:12:52+00:00"
+            "time": "2026-09-03T12:19:37+00:00"
         },
         {
             "name": "doctrine/mongodb-odm-bundle",
@@ -1805,16 +1797,16 @@
         },
         {
             "name": "doctrine/orm",
-            "version": "3.6.8",
+            "version": "3.6.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/doctrine/orm.git",
-                "reference": "a4d13ed5b11e7f7b4d654b1adf95432031ae3ffc"
+                "reference": "bc217c0e19c3a9eadfa67697143b87c9ba01272c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/doctrine/orm/zipball/a4d13ed5b11e7f7b4d654b1adf95432031ae3ffc",
-                "reference": "a4d13ed5b11e7f7b4d654b1adf95432031ae3ffc",
+                "url": "https://api.github.com/repos/doctrine/orm/zipball/bc217c0e19c3a9eadfa67697143b87c9ba01272c",
+                "reference": "bc217c0e19c3a9eadfa67697143b87c9ba01272c",
                 "shasum": ""
             },
             "require": {
@@ -1844,7 +1836,6 @@
                 "symfony/cache": "^5.4 || ^6.2 || ^7.0 || ^8.0"
             },
             "suggest": {
-                "ext-deepclone": "Improves performance when not using native lazy objects (Symfony 8.1+)",
                 "ext-dom": "Provides support for XSD validation for XML mapping files",
                 "symfony/cache": "Provides cache support for Setup Tool with doctrine/cache 2.0"
             },
@@ -1888,9 +1879,9 @@
             ],
             "support": {
                 "issues": "https://github.com/doctrine/orm/issues",
-                "source": "https://github.com/doctrine/orm/tree/3.6.8"
+                "source": "https://github.com/doctrine/orm/tree/3.6.7"
             },
-            "time": "2026-08-05T19:05:32+00:00"
+            "time": "2026-05-25T16:45:47+00:00"
         },
         {
             "name": "doctrine/persistence",
@@ -2248,16 +2239,16 @@
         },
         {
             "name": "league/flysystem",
-            "version": "3.35.2",
+            "version": "3.36.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/flysystem.git",
-                "reference": "b277b5dc3d56650b68904117124e79c851e12376"
+                "reference": "f7fb152932f30072d573510cbd4dd657d6475b25"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/flysystem/zipball/b277b5dc3d56650b68904117124e79c851e12376",
-                "reference": "b277b5dc3d56650b68904117124e79c851e12376",
+                "url": "https://api.github.com/repos/thephpleague/flysystem/zipball/f7fb152932f30072d573510cbd4dd657d6475b25",
+                "reference": "f7fb152932f30072d573510cbd4dd657d6475b25",
                 "shasum": ""
             },
             "require": {
@@ -2325,22 +2316,22 @@
             ],
             "support": {
                 "issues": "https://github.com/thephpleague/flysystem/issues",
-                "source": "https://github.com/thephpleague/flysystem/tree/3.35.2"
+                "source": "https://github.com/thephpleague/flysystem/tree/3.36.0"
             },
-            "time": "2026-07-06T14:42:07+00:00"
+            "time": "2026-09-02T08:00:27+00:00"
         },
         {
             "name": "league/flysystem-local",
-            "version": "3.31.0",
+            "version": "3.35.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/flysystem-local.git",
-                "reference": "2f669db18a4c20c755c2bb7d3a7b0b2340488079"
+                "reference": "a099b24dce160f3b2239043d13d47c4a1a214ea4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/flysystem-local/zipball/2f669db18a4c20c755c2bb7d3a7b0b2340488079",
-                "reference": "2f669db18a4c20c755c2bb7d3a7b0b2340488079",
+                "url": "https://api.github.com/repos/thephpleague/flysystem-local/zipball/a099b24dce160f3b2239043d13d47c4a1a214ea4",
+                "reference": "a099b24dce160f3b2239043d13d47c4a1a214ea4",
                 "shasum": ""
             },
             "require": {
@@ -2374,9 +2365,9 @@
                 "local"
             ],
             "support": {
-                "source": "https://github.com/thephpleague/flysystem-local/tree/3.31.0"
+                "source": "https://github.com/thephpleague/flysystem-local/tree/3.35.3"
             },
-            "time": "2026-01-23T15:30:45+00:00"
+            "time": "2026-08-12T13:29:21+00:00"
         },
         {
             "name": "league/mime-type-detection",
@@ -2436,21 +2427,21 @@
         },
         {
             "name": "mongodb/mongodb",
-            "version": "2.3.0",
+            "version": "2.4.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mongodb/mongo-php-library",
-                "reference": "12e56461166d915e3dd8e4969ad0940ed5207d88"
+                "reference": "1fbdc2ffff18a1ad6d92043b40060e4f546982ff"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mongodb/mongo-php-library/zipball/12e56461166d915e3dd8e4969ad0940ed5207d88",
-                "reference": "12e56461166d915e3dd8e4969ad0940ed5207d88",
+                "url": "https://api.github.com/repos/mongodb/mongo-php-library/zipball/1fbdc2ffff18a1ad6d92043b40060e4f546982ff",
+                "reference": "1fbdc2ffff18a1ad6d92043b40060e4f546982ff",
                 "shasum": ""
             },
             "require": {
                 "composer-runtime-api": "^2.0",
-                "ext-mongodb": "^2.3",
+                "ext-mongodb": "^2.4",
                 "php": "^8.1",
                 "psr/log": "^1.1.4|^2|^3",
                 "symfony/polyfill-php85": "^1.33"
@@ -2461,7 +2452,7 @@
             "require-dev": {
                 "doctrine/coding-standard": "^12.0",
                 "phpunit/phpunit": "^10.5.35",
-                "rector/rector": "^2.3.4",
+                "rector/rector": "~2.5.9",
                 "squizlabs/php_codesniffer": "^3.7",
                 "vimeo/psalm": "~6.14.2"
             },
@@ -2505,20 +2496,20 @@
                 "mongodb",
                 "persistence"
             ],
-            "time": "2026-04-28T12:50:06+00:00"
+            "time": "2026-09-10T15:46:23+00:00"
         },
         {
             "name": "monolog/monolog",
-            "version": "3.10.0",
+            "version": "3.12.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Seldaek/monolog.git",
-                "reference": "b321dd6749f0bf7189444158a3ce785cc16d69b0"
+                "reference": "72c534fc0ab181ef52d92a68382318631e301608"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Seldaek/monolog/zipball/b321dd6749f0bf7189444158a3ce785cc16d69b0",
-                "reference": "b321dd6749f0bf7189444158a3ce785cc16d69b0",
+                "url": "https://api.github.com/repos/Seldaek/monolog/zipball/72c534fc0ab181ef52d92a68382318631e301608",
+                "reference": "72c534fc0ab181ef52d92a68382318631e301608",
                 "shasum": ""
             },
             "require": {
@@ -2544,6 +2535,7 @@
                 "phpstan/phpstan-strict-rules": "^2",
                 "phpunit/phpunit": "^10.5.17 || ^11.0.7",
                 "predis/predis": "^1.1 || ^2",
+                "psr/clock": "^1.0",
                 "rollbar/rollbar": "^4.0",
                 "ruflin/elastica": "^7 || ^8",
                 "symfony/mailer": "^5.4 || ^6",
@@ -2562,6 +2554,7 @@
                 "graylog2/gelf-php": "Allow sending log messages to a GrayLog2 server",
                 "mongodb/mongodb": "Allow sending log messages to a MongoDB server (via library)",
                 "php-amqplib/php-amqplib": "Allow sending log messages to an AMQP server using php-amqplib",
+                "psr/clock": "Required to pass a clock to the Logger and control the timestamp of log records",
                 "rollbar/rollbar": "Allow sending log messages to Rollbar",
                 "ruflin/elastica": "Allow sending log messages to an Elastic Search server"
             },
@@ -2596,7 +2589,7 @@
             ],
             "support": {
                 "issues": "https://github.com/Seldaek/monolog/issues",
-                "source": "https://github.com/Seldaek/monolog/tree/3.10.0"
+                "source": "https://github.com/Seldaek/monolog/tree/3.12.0"
             },
             "funding": [
                 {
@@ -2608,7 +2601,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-01-02T08:56:05+00:00"
+            "time": "2026-09-09T08:34:20+00:00"
         },
         {
             "name": "psr/cache",
@@ -4653,16 +4646,16 @@
         },
         {
             "name": "symfony/polyfill-intl-normalizer",
-            "version": "v1.38.0",
+            "version": "v1.42.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-intl-normalizer.git",
-                "reference": "2d446c214bdbe5b71bde5011b060a05fece3ae6b"
+                "reference": "aa20edea75bd9c48cfecc8360922e5a6e5c44502"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-intl-normalizer/zipball/2d446c214bdbe5b71bde5011b060a05fece3ae6b",
-                "reference": "2d446c214bdbe5b71bde5011b060a05fece3ae6b",
+                "url": "https://api.github.com/repos/symfony/polyfill-intl-normalizer/zipball/aa20edea75bd9c48cfecc8360922e5a6e5c44502",
+                "reference": "aa20edea75bd9c48cfecc8360922e5a6e5c44502",
                 "shasum": ""
             },
             "require": {
@@ -4714,7 +4707,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-intl-normalizer/tree/v1.38.0"
+                "source": "https://github.com/symfony/polyfill-intl-normalizer/tree/v1.42.0"
             },
             "funding": [
                 {
@@ -4734,7 +4727,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-05-25T13:48:31+00:00"
+            "time": "2026-08-07T06:33:24+00:00"
         },
         {
             "name": "symfony/polyfill-mbstring",
@@ -4982,6 +4975,86 @@
             "time": "2026-07-01T12:47:55+00:00"
         },
         {
+            "name": "symfony/polyfill-php86",
+            "version": "v1.41.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony/polyfill-php86.git",
+                "reference": "6bc356ed3d8dbfeea8f0de235e34d670704e880e"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony/polyfill-php86/zipball/6bc356ed3d8dbfeea8f0de235e34d670704e880e",
+                "reference": "6bc356ed3d8dbfeea8f0de235e34d670704e880e",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.2"
+            },
+            "type": "library",
+            "extra": {
+                "thanks": {
+                    "url": "https://github.com/symfony/polyfill",
+                    "name": "symfony/polyfill"
+                }
+            },
+            "autoload": {
+                "files": [
+                    "bootstrap.php"
+                ],
+                "psr-4": {
+                    "Symfony\\Polyfill\\Php86\\": ""
+                },
+                "classmap": [
+                    "Resources/stubs"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Nicolas Grekas",
+                    "email": "p@tchwork.com"
+                },
+                {
+                    "name": "Symfony Community",
+                    "homepage": "https://symfony.com/contributors"
+                }
+            ],
+            "description": "Symfony polyfill backporting some PHP 8.6+ features to lower PHP versions",
+            "homepage": "https://symfony.com",
+            "keywords": [
+                "compatibility",
+                "polyfill",
+                "portable",
+                "shim"
+            ],
+            "support": {
+                "source": "https://github.com/symfony/polyfill-php86/tree/v1.41.0"
+            },
+            "funding": [
+                {
+                    "url": "https://symfony.com/sponsor",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/fabpot",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/nicolas-grekas",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-07-02T13:42:24+00:00"
+        },
+        {
             "name": "symfony/process",
             "version": "v8.0.13",
             "source": {
@@ -5128,16 +5201,16 @@
         },
         {
             "name": "symfony/service-contracts",
-            "version": "v3.7.1",
+            "version": "v3.7.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/service-contracts.git",
-                "reference": "c0a284bab1ed8aa0417e3d69250ab437739563a0"
+                "reference": "15e6a07ec2a2c75ceb1b21dd98105ee8456d2257"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/service-contracts/zipball/c0a284bab1ed8aa0417e3d69250ab437739563a0",
-                "reference": "c0a284bab1ed8aa0417e3d69250ab437739563a0",
+                "url": "https://api.github.com/repos/symfony/service-contracts/zipball/15e6a07ec2a2c75ceb1b21dd98105ee8456d2257",
+                "reference": "15e6a07ec2a2c75ceb1b21dd98105ee8456d2257",
                 "shasum": ""
             },
             "require": {
@@ -5191,7 +5264,7 @@
                 "standards"
             ],
             "support": {
-                "source": "https://github.com/symfony/service-contracts/tree/v3.7.1"
+                "source": "https://github.com/symfony/service-contracts/tree/v3.7.3"
             },
             "funding": [
                 {
@@ -5211,7 +5284,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-06-16T09:55:08+00:00"
+            "time": "2026-07-27T15:39:01+00:00"
         },
         {
             "name": "symfony/string",
@@ -6027,16 +6100,16 @@
         },
         {
             "name": "composer/ca-bundle",
-            "version": "1.5.13",
+            "version": "1.5.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/composer/ca-bundle.git",
-                "reference": "c008272789979f709f7fcb32c2ecf1d2db5e84e5"
+                "reference": "0c8abba0634f637bd78c4e451981da368d403463"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/composer/ca-bundle/zipball/c008272789979f709f7fcb32c2ecf1d2db5e84e5",
-                "reference": "c008272789979f709f7fcb32c2ecf1d2db5e84e5",
+                "url": "https://api.github.com/repos/composer/ca-bundle/zipball/0c8abba0634f637bd78c4e451981da368d403463",
+                "reference": "0c8abba0634f637bd78c4e451981da368d403463",
                 "shasum": ""
             },
             "require": {
@@ -6083,7 +6156,7 @@
             "support": {
                 "irc": "irc://irc.freenode.org/composer",
                 "issues": "https://github.com/composer/ca-bundle/issues",
-                "source": "https://github.com/composer/ca-bundle/tree/1.5.13"
+                "source": "https://github.com/composer/ca-bundle/tree/1.5.14"
             },
             "funding": [
                 {
@@ -6095,7 +6168,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-07-18T12:35:13+00:00"
+            "time": "2026-08-21T14:57:29+00:00"
         },
         {
             "name": "composer/class-map-generator",
@@ -6168,16 +6241,16 @@
         },
         {
             "name": "composer/composer",
-            "version": "2.10.2",
+            "version": "2.10.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/composer/composer.git",
-                "reference": "8d4439f572a97670a9edc039eb3b093cc976b4bc"
+                "reference": "f0de0bf90226853b841672f086d8b58b02332504"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/composer/composer/zipball/8d4439f572a97670a9edc039eb3b093cc976b4bc",
-                "reference": "8d4439f572a97670a9edc039eb3b093cc976b4bc",
+                "url": "https://api.github.com/repos/composer/composer/zipball/f0de0bf90226853b841672f086d8b58b02332504",
+                "reference": "f0de0bf90226853b841672f086d8b58b02332504",
                 "shasum": ""
             },
             "require": {
@@ -6188,6 +6261,8 @@
                 "composer/semver": "^3.3",
                 "composer/spdx-licenses": "^1.5.7",
                 "composer/xdebug-handler": "^2.0.2 || ^3.0.3",
+                "ext-filter": "*",
+                "ext-hash": "*",
                 "ext-json": "*",
                 "justinrainbow/json-schema": "^6.5.1",
                 "php": "^7.2.5 || ^8.0",
@@ -6265,7 +6340,7 @@
                 "irc": "ircs://irc.libera.chat:6697/composer",
                 "issues": "https://github.com/composer/composer/issues",
                 "security": "https://github.com/composer/composer/security/policy",
-                "source": "https://github.com/composer/composer/tree/2.10.2"
+                "source": "https://github.com/composer/composer/tree/2.10.3"
             },
             "funding": [
                 {
@@ -6277,7 +6352,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-07-01T09:24:45+00:00"
+            "time": "2026-08-27T11:34:23+00:00"
         },
         {
             "name": "composer/metadata-minifier",
@@ -6818,16 +6893,16 @@
         },
         {
             "name": "friendsofphp/php-cs-fixer",
-            "version": "v3.95.19",
+            "version": "v3.95.25",
             "source": {
                 "type": "git",
                 "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer.git",
-                "reference": "8a06c4ad6bd580b7920bd5ff81b271ca1158507e"
+                "reference": "2cdfc1f3daf173d83a1ebb6177949b58c95de6ff"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/PHP-CS-Fixer/PHP-CS-Fixer/zipball/8a06c4ad6bd580b7920bd5ff81b271ca1158507e",
-                "reference": "8a06c4ad6bd580b7920bd5ff81b271ca1158507e",
+                "url": "https://api.github.com/repos/PHP-CS-Fixer/PHP-CS-Fixer/zipball/2cdfc1f3daf173d83a1ebb6177949b58c95de6ff",
+                "reference": "2cdfc1f3daf173d83a1ebb6177949b58c95de6ff",
                 "shasum": ""
             },
             "require": {
@@ -6863,7 +6938,6 @@
                 "infection/infection": "^0.32.7",
                 "justinrainbow/json-schema": "^6.10.0",
                 "keradus/cli-executor": "^2.3",
-                "mikey179/vfsstream": "^1.6.12",
                 "php-coveralls/php-coveralls": "^2.9.1",
                 "php-cs-fixer/phpunit-constraint-isidenticalstring": "^1.8",
                 "php-cs-fixer/phpunit-constraint-xmlmatchesxsd": "^1.8",
@@ -6911,7 +6985,7 @@
             ],
             "support": {
                 "issues": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues",
-                "source": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/tree/v3.95.19"
+                "source": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/tree/v3.95.25"
             },
             "funding": [
                 {
@@ -6919,7 +6993,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-08-17T16:24:07+00:00"
+            "time": "2026-09-08T11:11:37+00:00"
         },
         {
             "name": "friendsoftwig/twigcs",
@@ -7044,19 +7118,20 @@
         },
         {
             "name": "justinrainbow/json-schema",
-            "version": "6.10.0",
+            "version": "6.12.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/jsonrainbow/json-schema.git",
-                "reference": "8b1308a9d7bdbdb20ce87ef920f82b4564bb2d33"
+                "reference": "8ef236a1a37df364b518b7411a4b5bb95b040d79"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/jsonrainbow/json-schema/zipball/8b1308a9d7bdbdb20ce87ef920f82b4564bb2d33",
-                "reference": "8b1308a9d7bdbdb20ce87ef920f82b4564bb2d33",
+                "url": "https://api.github.com/repos/jsonrainbow/json-schema/zipball/8ef236a1a37df364b518b7411a4b5bb95b040d79",
+                "reference": "8ef236a1a37df364b518b7411a4b5bb95b040d79",
                 "shasum": ""
             },
             "require": {
+                "ext-filter": "*",
                 "ext-json": "*",
                 "marc-mabe/php-enum": "^4.4",
                 "php": "^7.2 || ^8.0"
@@ -7089,20 +7164,9 @@
             ],
             "authors": [
                 {
-                    "name": "Bruno Prieto Reis",
-                    "email": "bruno.p.reis@gmail.com"
-                },
-                {
-                    "name": "Justin Rainbow",
-                    "email": "justin.rainbow@gmail.com"
-                },
-                {
-                    "name": "Igor Wiedler",
-                    "email": "igor@wiedler.ch"
-                },
-                {
-                    "name": "Robert Schönthal",
-                    "email": "seroscho@googlemail.com"
+                    "name": "Danny van der Sluijs",
+                    "email": "danny.vandersluijs@icloud.com",
+                    "role": "Maintainer"
                 }
             ],
             "description": "A library to validate a json schema.",
@@ -7113,9 +7177,9 @@
             ],
             "support": {
                 "issues": "https://github.com/jsonrainbow/json-schema/issues",
-                "source": "https://github.com/jsonrainbow/json-schema/tree/6.10.0"
+                "source": "https://github.com/jsonrainbow/json-schema/tree/6.12.0"
             },
-            "time": "2026-06-16T20:50:26+00:00"
+            "time": "2026-09-04T12:54:20+00:00"
         },
         {
             "name": "marc-mabe/php-enum",
@@ -7252,16 +7316,16 @@
         },
         {
             "name": "nikic/php-parser",
-            "version": "v5.8.0",
+            "version": "v5.9.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nikic/PHP-Parser.git",
-                "reference": "044a6a392ff8ad0d61f14370a5fbbd0a0107152f"
+                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/044a6a392ff8ad0d61f14370a5fbbd0a0107152f",
-                "reference": "044a6a392ff8ad0d61f14370a5fbbd0a0107152f",
+                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/9e33da9553fe7786f0962b35f4e4ecf01be89def",
+                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def",
                 "shasum": ""
             },
             "require": {
@@ -7303,9 +7367,9 @@
             ],
             "support": {
                 "issues": "https://github.com/nikic/PHP-Parser/issues",
-                "source": "https://github.com/nikic/PHP-Parser/tree/v5.8.0"
+                "source": "https://github.com/nikic/PHP-Parser/tree/v5.9.0"
             },
-            "time": "2026-07-04T14:30:18+00:00"
+            "time": "2026-09-13T18:51:52+00:00"
         },
         {
             "name": "pdepend/pdepend",
@@ -7313,12 +7377,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/pdepend/pdepend.git",
-                "reference": "694c96539213fd390d151a519126b18fd5cc57c5"
+                "reference": "2cdfa2dab627b79c8ee74146821bb65307a5bd30"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pdepend/pdepend/zipball/694c96539213fd390d151a519126b18fd5cc57c5",
-                "reference": "694c96539213fd390d151a519126b18fd5cc57c5",
+                "url": "https://api.github.com/repos/pdepend/pdepend/zipball/2cdfa2dab627b79c8ee74146821bb65307a5bd30",
+                "reference": "2cdfa2dab627b79c8ee74146821bb65307a5bd30",
                 "shasum": ""
             },
             "require": {
@@ -7337,7 +7401,7 @@
                 "easy-doc/easy-doc": "^1.2.3",
                 "friendsofphp/php-cs-fixer": "^3.57",
                 "gregwar/rst": "^1.0.6",
-                "phpstan/phpstan": "~2.1.32",
+                "phpstan/phpstan": "~2.2",
                 "phpunit/phpunit": "^10.5.20,<10.5.32 || ^11.0.0",
                 "squizlabs/php_codesniffer": "^3.8.0"
             },
@@ -7380,7 +7444,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-08-02T08:21:05+00:00"
+            "time": "2026-09-15T12:56:29+00:00"
         },
         {
             "name": "phar-io/manifest",
@@ -7567,12 +7631,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpmd/phpmd.git",
-                "reference": "8b245e6203de960c35005ddc18e9c2616d5bb9c0"
+                "reference": "1351e0bb4e2b85fcfe3c61c35317b13df0d61eeb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpmd/phpmd/zipball/8b245e6203de960c35005ddc18e9c2616d5bb9c0",
-                "reference": "8b245e6203de960c35005ddc18e9c2616d5bb9c0",
+                "url": "https://api.github.com/repos/phpmd/phpmd/zipball/1351e0bb4e2b85fcfe3c61c35317b13df0d61eeb",
+                "reference": "1351e0bb4e2b85fcfe3c61c35317b13df0d61eeb",
                 "shasum": ""
             },
             "require": {
@@ -7648,7 +7712,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-08-16T14:16:09+00:00"
+            "time": "2026-09-14T11:34:32+00:00"
         },
         {
             "name": "phpro/grumphp-shim",
@@ -7711,11 +7775,11 @@
         },
         {
             "name": "phpstan/phpstan",
-            "version": "2.2.8",
+            "version": "2.2.14",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/e285254e60f33c21902efef4a926ca0987c06804",
-                "reference": "e285254e60f33c21902efef4a926ca0987c06804",
+                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/9c672e7a8e791dfc3d30e55f683e73fc0b63a3ac",
+                "reference": "9c672e7a8e791dfc3d30e55f683e73fc0b63a3ac",
                 "shasum": ""
             },
             "require": {
@@ -7771,7 +7835,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-08-04T22:21:45+00:00"
+            "time": "2026-09-12T21:39:33+00:00"
         },
         {
             "name": "phpstan/phpstan-doctrine",
